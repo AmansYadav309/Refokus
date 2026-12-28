@@ -2,7 +2,7 @@
 
 A modern, animated agency-style web application built with React, Vite, Tailwind CSS, Framer Motion, and Locomotive Scroll.
 
-Based on [BhushanBitwise/Refokus-Website-Clone](https://github.com/BhushanBitwise/Refokus-Website-Clone).
+
 
 ## Tech Stack
 
