@@ -1,6 +1,4 @@
-import React from 'react';
 import Button from './Button';
-import b2 from "../assets/b2.mp4";
 
 function Product({val,mover,index}){
 

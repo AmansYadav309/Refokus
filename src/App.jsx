@@ -1,4 +1,3 @@
-import React from "react";
 import Navbar from "./Components/Navbar";
 import Work from "./Components/Work";
 import Stripes from "./Components/Stripes";
@@ -10,7 +9,7 @@ import LocomotiveScroll from 'locomotive-scroll';
 
 
 function App(){
-const locomotiveScroll = new LocomotiveScroll();
+new LocomotiveScroll();
 
   return(
     <div className="w-full h-screen bg-zinc-900 text-white font-Gilroy ">

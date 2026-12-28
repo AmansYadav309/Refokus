@@ -1,5 +1,4 @@
-import React, { useState } from "react";
-import { motion, useMotionValueEvent } from "framer-motion";
+import { useState } from "react";
 import { useScroll } from "motion/react"
 function Work(){
     var [images,setImages]=useState([
@@ -57,7 +56,7 @@ function Work(){
             <div className="relative max-w-screen-lg mx-auto ">
                 <h1 className= "font-[350]  text-[29vw] text-center tracking-tighter select-none leading-none">work</h1>
                 <div className="absolute top-0 w-full h-full">
-                    {images.map((elem,index)=>(elem.isActive && (<img className="opacity-90 absolute w-60 rounded-lg -translate-x-[50%] -translate-y-[50%] " src={elem.href} style={{top:elem.top,left:elem.left}} alt="" />)))}
+                    {images.map((elem,index)=>(elem.isActive && (<img key={index} className="opacity-90 absolute w-60 rounded-lg -translate-x-[50%] -translate-y-[50%] " src={elem.href} style={{top:elem.top,left:elem.left}} alt="" />)))}
                 </div>
             </div>
         </div>

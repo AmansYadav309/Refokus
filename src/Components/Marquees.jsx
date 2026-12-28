@@ -1,4 +1,3 @@
-import React from "react";
 import Marquee from "./Marquee";
 
 function Marquees() {

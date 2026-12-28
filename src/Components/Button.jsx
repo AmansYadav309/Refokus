@@ -1,4 +1,3 @@
-import React from "react";
 import { IoIosReturnRight } from "react-icons/io";
 function Button({title="Get Started"}){
   return(

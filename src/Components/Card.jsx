@@ -1,8 +1,6 @@
 /* eslint-disable react/prop-types */
 import { motion } from "framer-motion";
-import React from "react";
 import { FaArrowRightLong } from "react-icons/fa6";
-import Button from "./Button";
 
 function Card({ width, start, para, hover = "true" }) {
   return (
